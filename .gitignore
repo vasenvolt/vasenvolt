@@ -1,0 +1,13 @@
+mosquitto/config/pwfile
+mosquitto/data/mosquitto.db
+data/
+__pycache__/
+*.pyc
+node_modules/
+
+#secrets
+backend/.env.staging
+backend/.env.production
+backend/.env.development
+backend/.env.test
+
